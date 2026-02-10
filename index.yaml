@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  apache-php:
+  - apiVersion: v2
+    appVersion: "1.0"
+    created: "2026-02-10T12:41:26.666117+05:30"
+    description: Apache with PHP custom Helm chart
+    digest: 39a3bc2fbac489768fc6abc0a263b16f7afcad21c187ebabefdcd0d711236169
+    name: apache-php
+    type: application
+    urls:
+    - apache-php-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-02-10T12:41:26.6650733+05:30"
